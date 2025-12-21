@@ -135,11 +135,11 @@ The frontend will run on:
 
 Fill out the form with details like:
 
-- Name: `Sameer Senapati`
-- Age: `25`
+- Name: `Ajay Mondikathi`
+- Age: `24`
 - Gender: `Male`
-- Fitness Level: `Beginner`
-- Goal: `Weight Loss`
+- Fitness Level: `Intermediate`
+- Goal: `Weight Gain`
 
 Click **"Get Workout Plan"** and wait for the AI to generate a complete plan tailored to your input.
 
@@ -180,7 +180,7 @@ Make your changes, then submit a PR. 🙌
 
 MIT License
 
-Copyright (c) 2025 Sameer
+Copyright (c) 2025 Ajay
 ---
 
 ## 🙏 Acknowledgements
@@ -192,7 +192,7 @@ Copyright (c) 2025 Sameer
 
 ---
 
-> Created with ❤️ by Sameer Senapati
+> Created with ❤️ by Ajay Mondikathi
 
 
 
