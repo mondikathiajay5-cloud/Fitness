@@ -14,7 +14,7 @@ An intelligent full-stack application that generates personalized workout plans 
 
 ## 📷 Preview
 
-><img width="1434" height="862" alt="image" src="image to crop.png" />
+><img width="1434" height="862" alt="image" src="front page.png" />
 
 > <img width="1436" height="891" alt="image" src="https://github.com/user-attachments/assets/e9170b62-0851-4611-92eb-1739ade85f74" />
 
